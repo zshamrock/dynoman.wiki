@@ -1,4 +1,4 @@
-One of the unique features of the manager is the ability to run a "foreign" query.
+One of the unique features of the manager is the ability to create and run a "foreign" query.
 
 The foreign query is the query where you run a query for another table based on the values of the current table.
 
