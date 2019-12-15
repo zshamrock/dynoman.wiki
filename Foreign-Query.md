@@ -46,7 +46,7 @@ Shots.TeamId = Sessions.TeamId
 
 Sometimes you can only configure part of the query and the rest you would need to provide when running the query.
 
-For this can set not the exact value from the foreign table, but put the `?` instead. When running the query the popup will be displayed to let you know to fill the values for these `?` placeholders. And so the foreign query would now look like:
+In this case, you can set not the exact value from the foreign table but put the `?` instead. When running the query the popup will be displayed to let you know to fill the values for these `?` placeholders. And so the foreign query would now look like:
 
 ```
 Shots.TeamId = ?
