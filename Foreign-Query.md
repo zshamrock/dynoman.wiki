@@ -6,7 +6,7 @@ Below is an explanation of how to use them.
 
 ## Sample data structure
 
-All the examples below will be explained on top of the following 2 tables:
+All the examples below will be explained on top of the following 3 tables:
 
 ### Games
 
