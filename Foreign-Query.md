@@ -44,7 +44,7 @@ Assume you are on the `Sessions` table data and would like to see shots for that
 Shots.TeamId = Sessions.TeamId
 ```
 
-[https://github.com/zshamrock/dynoman/blob/master/wiki/images/fq-normal.gif](Normal)
+![Normal](https://github.com/zshamrock/dynoman/blob/master/wiki/images/fq-normal.gif)
 
 ## User input based query
 
