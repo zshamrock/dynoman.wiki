@@ -6,6 +6,8 @@ Below is an explanation of how to use them.
 
 ## Sample data structure
 
+![Tables](https://github.com/zshamrock/dynoman/blob/master/wiki/images/connect.gif)
+
 All the examples below will be explained on top of the following 3 tables:
 
 ### Games
@@ -42,6 +44,8 @@ Assume you are on the `Sessions` table data and would like to see shots for that
 Shots.TeamId = Sessions.TeamId
 ```
 
+[https://github.com/zshamrock/dynoman/blob/master/wiki/images/fq-normal.gif](Normal)
+
 ## User input based query
 
 Sometimes you can only configure part of the query and the rest you would need to provide when running the query.
@@ -52,6 +56,8 @@ In this case, you can set not the exact value from the foreign table but put the
 Shots.TeamId = ?
 ```
 
+![User Input](https://github.com/zshamrock/dynoman/blob/master/wiki/images/fq-qm.gif)
+
 ## Collection like query
 
 If you use the attribute which represents the collection like type, i.e. set or list then one query will be run for each of the value from the corresponding collection. Like in the following case:
@@ -61,3 +67,5 @@ Sessions.Id = Games.Sessions
 ```
 
 will result in multiple queries where `Sessions.Id` will be equal to each of the values from the `Games.Sessions` collection.
+
+![Collection](https://github.com/zshamrock/dynoman/blob/master/wiki/images/fq-sessions.gif)
